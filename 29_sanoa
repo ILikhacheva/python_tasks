@@ -1,0 +1,15 @@
+def Parittomat():
+    tulos = []
+    t = 0
+    a = 0
+    while t<29:
+        if a%2==0:
+            a+=1
+            continue
+        else:
+            tulos.append(a)
+            a+=1
+            t+=1
+    return tulos
+
+print(Parittomat())
